@@ -5,6 +5,11 @@ import type { Lead } from '@/lib/supabase';
 
 export async function submitBookingForm(data: Lead) {
   try {
+    if (!supabase) {
+      console.warn('Supabase is not configured. Booking form submission skipped.');
+      return { success: false, error: 'Database is not configured. Please contact support.' };
+    }
+
     const { error } = await supabase
       .from('leads')
       .insert([
