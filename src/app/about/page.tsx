@@ -22,7 +22,7 @@ export default function AboutPage() {
               <span className="gradient-text">Every Solution.</span>
             </h1>
             <p className="text-lg text-[var(--color-text-secondary)] max-w-3xl mx-auto">
-              A2Z Nexus Consultancy is Bangladesh&apos;s premier full-stack enterprise advisory firm. We combine deep technology expertise with strategic business consulting to deliver transformative solutions for organizations worldwide.
+              Eduint Consultancy is Bangladesh&apos;s premier full-stack enterprise advisory firm. We combine deep technology expertise with strategic business consulting to deliver transformative solutions for organizations worldwide.
             </p>
           </AnimatedSection>
         </div>
@@ -40,7 +40,7 @@ export default function AboutPage() {
               </h2>
               <div className="space-y-4 text-[var(--color-text-secondary)] leading-relaxed">
                 <p>
-                  Founded with a vision to bridge the gap between world-class enterprise solutions and the rapidly growing Bangladesh market, A2Z Nexus has evolved into a comprehensive consultancy powerhouse.
+                  Founded with a vision to bridge the gap between world-class enterprise solutions and the rapidly growing Bangladesh market, Eduint has evolved into a comprehensive consultancy powerhouse.
                 </p>
                 <p>
                   We recognized that businesses don&apos;t need multiple vendors — they need one strategic partner who understands the full spectrum of modern enterprise challenges. From AI-powered automation to legal compliance, from software architecture to investment advisory — we deliver it all under one roof.
@@ -120,7 +120,7 @@ export default function AboutPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionHeading
             title="Our Journey"
-            subtitle="Key milestones in the A2Z Nexus Consultancy story."
+            subtitle="Key milestones in the Eduint Consultancy story."
           />
           <div className="max-w-3xl mx-auto space-y-0">
             {milestones.map((m, i) => (
@@ -160,7 +160,7 @@ export default function AboutPage() {
         <div className="absolute inset-0 section-gradient-alt" />
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionHeading
-            title="Why Choose A2Z Nexus?"
+            title="Why Choose Eduint?"
             subtitle="What sets us apart from traditional consultancies and software firms."
           />
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto">

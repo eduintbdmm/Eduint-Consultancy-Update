@@ -21,7 +21,7 @@ export default function FooterCTA() {
             <span className="gradient-text">Enterprise Solution?</span>
           </h2>
           <p className="text-lg text-[var(--color-text-secondary)] mb-10 max-w-2xl mx-auto">
-            Let&apos;s discuss how A2Z Nexus Consultancy can architect the perfect strategy, software, or AI solution for your business.
+            Let&apos;s discuss how Eduint Consultancy can architect the perfect strategy, software, or AI solution for your business.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <GlowButton href="/contact">

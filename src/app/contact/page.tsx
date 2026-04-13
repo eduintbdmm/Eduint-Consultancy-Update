@@ -40,7 +40,7 @@ export default function ContactPage() {
               <span className="gradient-text">Extraordinary</span>
             </h1>
             <p className="text-lg text-[var(--color-text-secondary)] max-w-3xl mx-auto">
-              Ready to transform your business? Book a free strategy consultation and let&apos;s discuss how A2Z Nexus can help you achieve your goals.
+              Ready to transform your business? Book a free strategy consultation and let&apos;s discuss how Eduint can help you achieve your goals.
             </p>
           </AnimatedSection>
         </div>
@@ -169,7 +169,7 @@ export default function ContactPage() {
                 <div className="space-y-6">
                   {/* Contact cards */}
                   {[
-                    { icon: Mail, title: 'Email Us', detail: 'info@a2znexus.com', sub: 'We respond within 24 hours', color: '#6366f1' },
+                    { icon: Mail, title: 'Email Us', detail: 'info@eduint.com', sub: 'We respond within 24 hours', color: '#6366f1' },
                     { icon: Phone, title: 'Call Us', detail: '+880 1700-000000', sub: 'Mon-Sat, 9 AM - 8 PM BST', color: '#8b5cf6' },
                     { icon: MapPin, title: 'Visit Us', detail: 'Dhaka, Bangladesh', sub: 'Gulshan, Dhaka 1212', color: '#06b6d4' },
                     { icon: MessageSquare, title: 'WhatsApp', detail: '+880 1700-000000', sub: 'Quick response via WhatsApp', color: '#10b981' },

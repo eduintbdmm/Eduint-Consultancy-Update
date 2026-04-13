@@ -337,7 +337,7 @@ export default function HomePage() {
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionHeading
             title="Client Testimonials"
-            subtitle="What our enterprise clients say about working with A2Z Nexus Consultancy."
+            subtitle="What our enterprise clients say about working with Eduint Consultancy."
           />
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">

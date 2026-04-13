@@ -64,7 +64,7 @@ export default function ChatbotDemo() {
           <Bot size={20} className="text-white" />
         </div>
         <div>
-          <div className="text-sm font-semibold text-[var(--color-text-primary)]">A2Z Nexus AI Assistant</div>
+          <div className="text-sm font-semibold text-[var(--color-text-primary)]">Eduint AI Assistant</div>
           <div className="text-xs text-green-400 flex items-center gap-1">
             <span className="w-2 h-2 rounded-full bg-green-400 animate-pulse" />
             Online

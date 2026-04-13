@@ -37,11 +37,11 @@ export default function Footer() {
             <div>
               <div className="flex items-center gap-2 mb-4">
                 <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-[var(--color-accent-primary)] to-[var(--color-accent-secondary)] flex items-center justify-center text-white font-bold text-lg">
-                  A2Z
+                  Edu
                 </div>
                 <div>
                   <span className="text-lg font-bold text-[var(--color-text-primary)]" style={{ fontFamily: 'var(--font-heading)' }}>
-                    A2Z Nexus
+                    Eduint
                   </span>
                 </div>
               </div>
@@ -49,8 +49,8 @@ export default function Footer() {
                 From AI to Investment — We Build Every Solution Your Business Needs. Your strategic partner for digital transformation.
               </p>
               <div className="space-y-3">
-                <a href="mailto:info@a2znexus.com" className="flex items-center gap-2 text-sm text-[var(--color-text-secondary)] hover:text-[var(--color-accent-primary)] transition-colors">
-                  <Mail size={14} /> info@a2znexus.com
+                <a href="mailto:info@eduint.com" className="flex items-center gap-2 text-sm text-[var(--color-text-secondary)] hover:text-[var(--color-accent-primary)] transition-colors">
+                  <Mail size={14} /> info@eduint.com
                 </a>
                 <a href="tel:+8801700000000" className="flex items-center gap-2 text-sm text-[var(--color-text-secondary)] hover:text-[var(--color-accent-primary)] transition-colors">
                   <Phone size={14} /> +880 1700-000000
@@ -120,7 +120,7 @@ export default function Footer() {
         {/* Bottom Bar */}
         <div className="mt-16 pt-8 border-t border-[var(--color-border-glass)] flex flex-col md:flex-row items-center justify-between gap-4">
           <p className="text-xs text-[var(--color-text-muted)]">
-            © {new Date().getFullYear()} A2Z Nexus Consultancy. All rights reserved.
+            © {new Date().getFullYear()} Eduint Consultancy. All rights reserved.
           </p>
           <div className="flex gap-6">
             <Link href="#" className="text-xs text-[var(--color-text-muted)] hover:text-[var(--color-text-secondary)] transition-colors">

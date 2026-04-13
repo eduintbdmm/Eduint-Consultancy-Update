@@ -259,7 +259,7 @@ export const testimonials = [
   {
     name: 'Dr. Tahsin Ahmed',
     role: 'CEO, MedLife Hospital Group',
-    quote: 'A2Z Nexus transformed our entire hospital operations. The ERP system they built has saved us millions in operational costs and dramatically improved patient care.',
+    quote: 'Eduint transformed our entire hospital operations. The ERP system they built has saved us millions in operational costs and dramatically improved patient care.',
     rating: 5,
   },
   {
@@ -271,7 +271,7 @@ export const testimonials = [
   {
     name: 'Kamal Hossain',
     role: 'Founder, TechBridge Startups',
-    quote: 'From concept to deployment in just 6 weeks. A2Z Nexus delivered a production-grade SaaS platform that exceeded every expectation. Truly enterprise-level work.',
+    quote: 'From concept to deployment in just 6 weeks. Eduint delivered a production-grade SaaS platform that exceeded every expectation. Truly enterprise-level work.',
     rating: 5,
   },
   {
@@ -324,7 +324,7 @@ export const navLinks = [
 // ============================================
 
 export const chatMessages = [
-  { role: 'bot' as const, text: 'Hello! 👋 Welcome to A2Z Nexus Consultancy. How can I help you today?' },
+  { role: 'bot' as const, text: 'Hello! 👋 Welcome to Eduint Consultancy. How can I help you today?' },
   { role: 'user' as const, text: 'I need a custom ERP system for my manufacturing company.' },
   { role: 'bot' as const, text: 'Excellent! We specialize in enterprise ERP solutions. A few questions:\n\n• How many departments need to be integrated?\n• Do you need supply chain management features?\n• What\'s your estimated timeline?' },
   { role: 'user' as const, text: 'About 8 departments. Yes, full supply chain. Within 3 months.' },
@@ -374,7 +374,7 @@ export const companyValues = [
 ];
 
 export const milestones = [
-  { year: '2020', title: 'Founded', description: 'A2Z Nexus Consultancy established in Dhaka, Bangladesh' },
+  { year: '2020', title: 'Founded', description: 'Eduint Consultancy established in Dhaka, Bangladesh' },
   { year: '2021', title: 'First Enterprise Client', description: 'Delivered full-scale ERP for leading healthcare provider' },
   { year: '2022', title: 'AI Division Launched', description: 'Expanded into AI chatbots, automation, and intelligent systems' },
   { year: '2023', title: '100+ Clients Milestone', description: 'Crossed 100 enterprise clients across banking, healthcare, and education' },

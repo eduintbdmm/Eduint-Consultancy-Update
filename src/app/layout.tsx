@@ -3,6 +3,7 @@ import { Inter, Outfit } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
+import BirdCursor from "@/components/ui/BirdCursor";
 
 const inter = Inter({
   variable: "--font-body",
@@ -17,7 +18,7 @@ const outfit = Outfit({
 });
 
 export const metadata: Metadata = {
-  title: "A2Z Nexus Consultancy | Enterprise Solutions & Digital Transformation",
+  title: "Eduint Consultancy | Enterprise Solutions & Digital Transformation",
   description:
     "From AI to Investment — We Build Every Solution Your Business Needs. Software development, AI automation, legal advisory, financial consulting, and more. Based in Bangladesh, serving globally.",
   keywords: [
@@ -26,7 +27,7 @@ export const metadata: Metadata = {
     "investment consulting", "study abroad"
   ],
   openGraph: {
-    title: "A2Z Nexus Consultancy | Enterprise Solutions & Digital Transformation",
+    title: "Eduint Consultancy | Enterprise Solutions & Digital Transformation",
     description: "Software. Legal. Finance. AI. Advisory. Operations. One strategic partner.",
     type: "website",
     locale: "en_US",
@@ -48,6 +49,7 @@ export default function RootLayout({
           fontFamily: "var(--font-body)",
         }}
       >
+        <BirdCursor />
         <Navbar />
         <main className="flex-1">{children}</main>
         <Footer />

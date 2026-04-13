@@ -40,11 +40,11 @@ export default function Navbar() {
             {/* Logo */}
             <Link href="/" className="flex items-center gap-2 group">
               <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-[var(--color-accent-primary)] to-[var(--color-accent-secondary)] flex items-center justify-center text-white font-bold text-lg transform transition-transform group-hover:scale-110 group-hover:rotate-3">
-                A2Z
+                Edu
               </div>
               <div>
                 <span className="text-lg font-bold text-[var(--color-text-primary)] block leading-tight" style={{ fontFamily: 'var(--font-heading)' }}>
-                  A2Z Nexus
+                  Eduint
                 </span>
                 <span className="text-[10px] uppercase tracking-[0.2em] text-[var(--color-text-muted)]">
                   Consultancy
