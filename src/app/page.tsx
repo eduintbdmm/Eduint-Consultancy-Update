@@ -1,8 +1,7 @@
 'use client';
 
 import { motion } from 'framer-motion';
-import { ArrowRight, Play, ChevronRight } from 'lucide-react';
-import ParticleBackground from '@/components/ui/ParticleBackground';
+import { ArrowRight, ChevronRight } from 'lucide-react';
 import GlowButton from '@/components/ui/GlowButton';
 import SectionHeading from '@/components/ui/SectionHeading';
 import AnimatedSection from '@/components/ui/AnimatedSection';
@@ -26,16 +25,23 @@ export default function HomePage() {
           HERO SECTION
           ============================================ */}
       <section className="relative min-h-screen flex items-center justify-center overflow-hidden pt-20">
-        {/* Particle background */}
-        <ParticleBackground />
+        {/* Video background */}
+        <video
+          autoPlay
+          loop
+          muted
+          playsInline
+          poster="/hero-bg.png"
+          className="absolute inset-0 w-full h-full object-cover"
+        >
+          <source src="/hero-bg.mp4" type="video/mp4" />
+        </video>
+
+        {/* Dark overlay for text readability */}
+        <div className="absolute inset-0 bg-black/60" />
 
         {/* Gradient overlays */}
         <div className="absolute inset-0 hero-gradient" />
-
-        {/* Floating shapes */}
-        <div className="floating-shape w-96 h-96 bg-[var(--color-accent-primary)] top-20 -left-48" style={{ animationDelay: '0s' }} />
-        <div className="floating-shape w-72 h-72 bg-[var(--color-accent-secondary)] bottom-20 -right-36" style={{ animationDelay: '3s' }} />
-        <div className="floating-shape w-56 h-56 bg-[var(--color-accent-cyan)] top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2" style={{ animationDelay: '1.5s' }} />
 
         <div className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           {/* Badge */}
