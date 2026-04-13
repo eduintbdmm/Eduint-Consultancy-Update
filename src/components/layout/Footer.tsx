@@ -1,6 +1,7 @@
 'use client';
 
 import Link from 'next/link';
+import Image from 'next/image';
 import { Mail, Phone, MapPin } from 'lucide-react';
 import AnimatedSection from '../ui/AnimatedSection';
 
@@ -35,13 +36,27 @@ export default function Footer() {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
             {/* Brand */}
             <div>
-              <div className="flex items-center gap-2 mb-4">
-                <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-[var(--color-accent-primary)] to-[var(--color-accent-secondary)] flex items-center justify-center text-white font-bold text-lg">
-                  Edu
+              <div className="flex items-center gap-4 mb-6">
+                <div className="relative flex items-center justify-center">
+                  {/* Glow ring */}
+                  <div className="absolute inset-[-6px] rounded-2xl bg-gradient-to-br from-[var(--color-accent-primary)]/20 via-[var(--color-accent-secondary)]/10 to-[var(--color-accent-cyan)]/15 blur-sm" />
+                  {/* Glass container */}
+                  <div className="relative w-[68px] h-[68px] rounded-2xl bg-white/[0.06] border border-white/[0.1] backdrop-blur-sm flex items-center justify-center">
+                    <Image
+                      src="/logo.svg"
+                      alt="Eduint Consultancy logo"
+                      width={48}
+                      height={52}
+                      className="invert brightness-[1.15] drop-shadow-[0_0_6px_rgba(99,102,241,0.5)]"
+                    />
+                  </div>
                 </div>
                 <div>
-                  <span className="text-lg font-bold text-[var(--color-text-primary)]" style={{ fontFamily: 'var(--font-heading)' }}>
+                  <span className="text-2xl font-extrabold text-[var(--color-text-primary)] block leading-tight tracking-tight" style={{ fontFamily: 'var(--font-heading)' }}>
                     Eduint
+                  </span>
+                  <span className="block text-[11px] uppercase tracking-[0.25em] text-[var(--color-accent-primary)] font-semibold">
+                    Consultancy
                   </span>
                 </div>
               </div>

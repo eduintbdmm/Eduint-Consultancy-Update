@@ -3,6 +3,7 @@
 import { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import Link from 'next/link';
+import Image from 'next/image';
 import { usePathname } from 'next/navigation';
 import { Menu, X } from 'lucide-react';
 import { navLinks } from '@/lib/data';
@@ -36,17 +37,29 @@ export default function Navbar() {
         }`}
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="flex items-center justify-between h-20">
+          <div className="flex items-center justify-between h-24">
             {/* Logo */}
-            <Link href="/" className="flex items-center gap-2 group">
-              <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-[var(--color-accent-primary)] to-[var(--color-accent-secondary)] flex items-center justify-center text-white font-bold text-lg transform transition-transform group-hover:scale-110 group-hover:rotate-3">
-                Edu
+            <Link href="/" className="flex items-center gap-4 group">
+              <div className="relative flex items-center justify-center">
+                {/* Glow ring behind logo */}
+                <div className="absolute inset-[-6px] rounded-2xl bg-gradient-to-br from-[var(--color-accent-primary)]/20 via-[var(--color-accent-secondary)]/10 to-[var(--color-accent-cyan)]/15 blur-sm group-hover:from-[var(--color-accent-primary)]/30 group-hover:via-[var(--color-accent-secondary)]/20 group-hover:to-[var(--color-accent-cyan)]/25 transition-all duration-500" />
+                {/* Glass container */}
+                <div className="relative w-[68px] h-[68px] rounded-2xl bg-white/[0.06] border border-white/[0.1] backdrop-blur-sm flex items-center justify-center transition-all duration-300 group-hover:border-[var(--color-accent-primary)]/30 group-hover:bg-white/[0.1] group-hover:scale-105">
+                  <Image
+                    src="/logo.svg"
+                    alt="Eduint Consultancy logo"
+                    width={48}
+                    height={52}
+                    className="invert brightness-[1.15] drop-shadow-[0_0_6px_rgba(99,102,241,0.5)]"
+                    priority
+                  />
+                </div>
               </div>
               <div>
-                <span className="text-lg font-bold text-[var(--color-text-primary)] block leading-tight" style={{ fontFamily: 'var(--font-heading)' }}>
+                <span className="text-2xl font-extrabold text-[var(--color-text-primary)] block leading-tight tracking-tight" style={{ fontFamily: 'var(--font-heading)' }}>
                   Eduint
                 </span>
-                <span className="text-[10px] uppercase tracking-[0.2em] text-[var(--color-text-muted)]">
+                <span className="text-[11px] uppercase tracking-[0.25em] text-[var(--color-accent-primary)] font-semibold">
                   Consultancy
                 </span>
               </div>
@@ -110,7 +123,7 @@ export default function Navbar() {
               animate={{ x: 0 }}
               exit={{ x: '100%' }}
               transition={{ duration: 0.3, ease: 'easeOut' }}
-              className="absolute right-0 top-0 bottom-0 w-80 bg-[var(--color-bg-secondary)] border-l border-[var(--color-border-glass)] p-6 pt-24"
+              className="absolute right-0 top-0 bottom-0 w-80 bg-[var(--color-bg-secondary)] border-l border-[var(--color-border-glass)] p-6 pt-28"
             >
               <div className="flex flex-col gap-2">
                 {navLinks.map((link, i) => (
