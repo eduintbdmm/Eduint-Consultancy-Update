@@ -67,11 +67,11 @@ export default function Footer() {
                 <a href="mailto:info@eduint.com" className="flex items-center gap-2 text-sm text-[var(--color-text-secondary)] hover:text-[var(--color-accent-primary)] transition-colors">
                   <Mail size={14} /> info@eduint.com
                 </a>
-                <a href="tel:+8801700000000" className="flex items-center gap-2 text-sm text-[var(--color-text-secondary)] hover:text-[var(--color-accent-primary)] transition-colors">
-                  <Phone size={14} /> +880 1700-000000
+                <a href="tel:+8801898934855" className="flex items-center gap-2 text-sm text-[var(--color-text-secondary)] hover:text-[var(--color-accent-primary)] transition-colors">
+                  <Phone size={14} /> +880 1898934855
                 </a>
-                <div className="flex items-center gap-2 text-sm text-[var(--color-text-secondary)]">
-                  <MapPin size={14} /> Dhaka, Bangladesh
+                <div className="flex items-start gap-2 text-sm text-[var(--color-text-secondary)]">
+                  <MapPin size={14} className="mt-0.5 shrink-0" /> 264 Elephant Road, Bata Signal, Dhaka 1205
                 </div>
               </div>
             </div>

@@ -113,7 +113,7 @@ export default function ContactPage() {
                             value={formData.phone}
                             onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
                             className="w-full bg-[var(--color-bg-glass)] border border-[var(--color-border-glass)] rounded-xl px-4 py-3 text-sm text-[var(--color-text-primary)] outline-none focus:border-[var(--color-accent-primary)]/50 transition-colors"
-                            placeholder="+880 1700-000000"
+                            placeholder="+880 1898934855"
                           />
                         </div>
                         <div>
@@ -170,9 +170,9 @@ export default function ContactPage() {
                   {/* Contact cards */}
                   {[
                     { icon: Mail, title: 'Email Us', detail: 'info@eduint.com', sub: 'We respond within 24 hours', color: '#6366f1' },
-                    { icon: Phone, title: 'Call Us', detail: '+880 1700-000000', sub: 'Mon-Sat, 9 AM - 8 PM BST', color: '#8b5cf6' },
-                    { icon: MapPin, title: 'Visit Us', detail: 'Dhaka, Bangladesh', sub: 'Gulshan, Dhaka 1212', color: '#06b6d4' },
-                    { icon: MessageSquare, title: 'WhatsApp', detail: '+880 1700-000000', sub: 'Quick response via WhatsApp', color: '#10b981' },
+                    { icon: Phone, title: 'Call Us', detail: '+880 1898934855', sub: 'Mon-Sat, 9 AM - 8 PM BST', color: '#8b5cf6' },
+                    { icon: MapPin, title: 'Visit Us', detail: '264 Elephant Road', sub: 'Bata Signal, Dhaka 1205', color: '#06b6d4' },
+                    { icon: MessageSquare, title: 'WhatsApp', detail: '+880 1898934855', sub: 'Quick response via WhatsApp', color: '#10b981' },
                   ].map((contact, i) => {
                     const Icon = contact.icon;
                     return (

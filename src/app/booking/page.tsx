@@ -285,7 +285,7 @@ export default function BookingPage() {
                               <input type="tel" value={formData.phone}
                                 onChange={e => setFormData({...formData, phone: e.target.value})}
                                 className="w-full bg-[var(--color-bg-glass)] border border-[var(--color-border-glass)] rounded-xl px-4 py-3 text-sm text-[var(--color-text-primary)] outline-none focus:border-[var(--color-accent-primary)]/50 transition-colors"
-                                placeholder="+880 1700-000000"
+                                placeholder="+880 1898934855"
                               />
                             </div>
                             <div>
